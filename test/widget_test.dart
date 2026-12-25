@@ -6,7 +6,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:flip_card/flip_card.dart';
+import 'package:flip_card_ce/flip_card.dart';
 
 void main() {
   testWidgets('smoke test', (WidgetTester tester) async {

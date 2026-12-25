@@ -1,3 +1,11 @@
+## [0.8.0]
+
+First release as `flip_card_ce`, a maintained fork of `flip_card` 0.7.0 (original repository archived).
+
+* The hidden side is not painted while turned away (fixes the opposite side showing through on web, Impeller and large displays).
+* No `Transform` while the card is at rest.
+* Requires Dart 3.4 / Flutter 3.22.
+
 # Change log
 All notable changes to this project will be documented in this file.
 
