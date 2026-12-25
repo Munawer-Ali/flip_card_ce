@@ -120,8 +120,8 @@ class _FlipCardTransitionState extends State<FlipCardTransition> {
 
   @override
   void dispose() {
-    super.dispose();
     widget.animation.removeStatusListener(_handleChange);
+    super.dispose();
   }
 
   void _handleChange(AnimationStatus status) {
@@ -202,14 +202,32 @@ class FlipTransition extends AnimatedWidget {
 
   @override
   Widget build(BuildContext context) {
+    final angle = animation.value;
+
+    // At rest there is nothing to transform. Painting through a 3D Transform
+    // anyway can blur the card or leave thin lines on some renderers.
+    if (angle == 0) return child;
+
+    // Turned edge-on (or further): this side can't be seen, so don't paint it.
+    // Some renderers (Impeller, web) still drew the edge of the hidden side.
+    if (angle.abs() >= pi / 2) {
+      return Visibility(
+        visible: false,
+        maintainSize: true,
+        maintainAnimation: true,
+        maintainState: true,
+        child: child,
+      );
+    }
+
     final transform = Matrix4.identity();
     transform.setEntry(3, 2, 0.001);
     switch (direction) {
       case Axis.horizontal:
-        transform.rotateY(animation.value);
+        transform.rotateY(angle);
         break;
       case Axis.vertical:
-        transform.rotateX(animation.value);
+        transform.rotateX(angle);
         break;
     }
 
