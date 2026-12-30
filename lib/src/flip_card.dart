@@ -1,7 +1,7 @@
 library;
 
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import 'flip_card_transition.dart';
 import 'flip_card_controller.dart';
