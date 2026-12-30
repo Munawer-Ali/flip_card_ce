@@ -1,13 +1,14 @@
 name: flip_card_ce
 description: >-
   Maintained fork of flip_card. Flip card animation widget for Flutter: tap or control the flip, horizontal or vertical, without the hidden side showing through.
-version: 0.8.1
+version: 0.8.2
 repository: https://github.com/Munawer-Ali/flip_card_ce
 issue_tracker: https://github.com/Munawer-Ali/flip_card_ce/issues
 topics:
   - card
   - flip
   - animation
+  - ui
   - widget
 
 environment:
@@ -24,3 +25,9 @@ dev_dependencies:
     sdk: flutter
 
 flutter:
+
+screenshots:
+  - description: 'FlipCard front, mid-flip and back'
+    path: screenshots/flip_card.png
+  - description: 'FlipCard front, mid-flip and back'
+    path: screenshots/flip-h.gif

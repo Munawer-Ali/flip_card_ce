@@ -4,7 +4,7 @@
 
 A maintained fork of [flip_card](https://pub.dev/packages/flip_card) by Bruno Jurković and fedeoo. The original repository is archived and the last release is from January 2023. Same API.
 
-**Switching from flip_card:** change the dependency to `flip_card_ce: ^0.8.0` and imports to `package:flip_card_ce/flip_card.dart`.
+**Switching from flip_card:** change the dependency to `flip_card_ce: ^0.8.2` and imports to `package:flip_card_ce/flip_card.dart`.
 
 **What's fixed in this fork**
 - The hidden side no longer shows through (web, Impeller, large screens)
